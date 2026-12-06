@@ -2,7 +2,7 @@
 
 > Aron Amos builds open-source tools for AI coding agents, and also does web app testing and WCAG 2.2 AA checks.
 
-Aron Amos runs Iron Adamant as a sole trader from Western Sydney, NSW, Australia, and works remotely by email at aron.amos@ironadamant.com. The main work is open-source tools that keep an AI coding agent useful over a long session: memory that survives compaction, a shared board, and stamps on their work. He builds them with AI coding agents. The tools are on npm as @iron_adamant and on the MCP Registry as io.github.IronAdamant. Web app testing is still available. A free first look is one customer journey. Paid testing: written scope, fixed price agreed before work starts. Packages are priced in US dollars, with no GST added (not registered for GST): Quick Check US$165, Standard Review US$330, Full Review US$650. He only looks at a system the owner owns, and only with written go-ahead.
+Aron Amos runs Iron Adamant as a sole trader from Western Sydney, NSW, Australia, and works remotely by email at info@ironadamant.com. The main work is open-source tools that keep an AI coding agent useful over a long session: memory that survives compaction, a shared board, and stamps on their work. He builds them with AI coding agents. The tools are on npm as @iron_adamant and on the MCP Registry as io.github.IronAdamant. Web app testing is still available. A free first look is one customer journey. Paid testing: written scope, fixed price agreed before work starts. Packages are priced in US dollars, with no GST added (not registered for GST): Quick Check US$165, Standard Review US$330, Full Review US$650. He only looks at a system the owner owns, and only with written go-ahead.
 
 ## Tools
 
@@ -38,5 +38,5 @@ Aron Amos runs Iron Adamant as a sole trader from Western Sydney, NSW, Australia
 ## Contact
 
 - [Contact](https://ironadamant.com/contact.html): Email, or ask for a free first look.
-- [Email](mailto:aron.amos@ironadamant.com): aron.amos@ironadamant.com
+- [Email](mailto:info@ironadamant.com): info@ironadamant.com
 - [Privacy](https://ironadamant.com/privacy.html): What happens to contact form messages.
