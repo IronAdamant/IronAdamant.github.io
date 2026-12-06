@@ -2,17 +2,11 @@
 
 Personal site for Aron Amos (Iron Adamant), from Western Sydney, NSW.
 
-QA for websites and apps built with AI tools. Free first look: one customer journey and the top 5 fixes.
+Open-source tools for AI coding agents: memory that survives compaction, a shared board, and stamps on their work. Built with AI coding agents.
 
-Three services.
+Web app testing and WCAG 2.2 AA checks stay available, including a free first look of one customer journey.
 
-Web app testing. The parts of an app that customers touch.
-
-Accessibility checks. Automated checks against WCAG 2.2 AA plus a manual pass.
-
-Security checks are open for booking. It isn't penetration testing.
-
-The tools on the Work page are proof I can build.
+The tools are on the Work page. Mem-Harness, Libellus, Relatum, CoordinationHub and Sigillum are the long-session ones. Auspex and Chisel are the testing tools.
 
 Paid testing: written scope, fixed price agreed before work starts.
 
@@ -22,8 +16,8 @@ Paid testing: written scope, fixed price agreed before work starts.
 
 | Page | Purpose |
 |------|---------|
-| `index.html` | Home: services, how an engagement works, case studies, selected work, about |
-| `work.html` | Tools and products, with filters. Includes Auspex and Chisel. |
+| `index.html` | Home: the tools, then web app testing, case studies, about |
+| `work.html` | Tools and products, with filters. Leads with the long-session tools. |
 | `case-studies.html` | Case studies list: DOER and Atlas Workshop |
 | `case-study.html` | Case study: DOER |
 | `atlas-workshop.html` | Atlas Workshop public-site notes |

@@ -1,15 +1,14 @@
 {
   "name": "Iron Adamant",
   "short_name": "Iron Adamant",
-  "description": "QA for websites and apps built with AI tools. Free first look: one customer journey and your top 5 fixes. Western Sydney, NSW.",
+  "description": "Open-source tools for AI coding agents: memory that survives compaction, a shared board, and stamps on their work. Also web app testing and WCAG 2.2 AA checks. Western Sydney, NSW.",
   "start_url": "/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0c0e12",
   "theme_color": "#3d9a7a",
   "categories": [
-    "qa",
-    "security",
+    "developer",
     "productivity"
   ],
   "icons": [
@@ -26,6 +25,6 @@
   ],
   "related_applications": [],
   "prefer_related_applications": false,
-  "version": "1.1.26",
-  "build_timestamp": "2026-11-16T07:32:36.691Z"
+  "version": "1.1.27",
+  "build_timestamp": "2026-12-06T16:54:47.939Z"
 }

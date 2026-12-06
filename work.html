@@ -70,7 +70,7 @@
 
     <title>Work | Iron Adamant</title>
     <meta name="description"
-        content="Tools and products Aron Amos has built and shipped. Proof he can build, including the testing tools Auspex and Chisel.">
+        content="Open-source tools for AI coding agents, including Mem-Harness, Libellus, Relatum, CoordinationHub and Sigillum.">
 
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -83,7 +83,7 @@
     <link rel="canonical" href="https://ironadamant.com/work.html">
     <meta property="og:title" content="Work | Iron Adamant">
     <meta property="og:description"
-        content="Tools and products Aron Amos has built and shipped. Proof he can build, including Auspex and Chisel.">
+        content="Open-source tools for AI coding agents, including Mem-Harness, Libellus, Relatum, CoordinationHub and Sigillum.">
     <meta property="og:url" content="https://ironadamant.com/work.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Iron Adamant">
@@ -92,7 +92,7 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Work | Iron Adamant">
-    <meta name="twitter:description" content="Tools and products Aron Amos has built and shipped. Proof he can build, including Auspex and Chisel.">
+    <meta name="twitter:description" content="Open-source tools for AI coding agents, including Mem-Harness, Libellus, Relatum, CoordinationHub and Sigillum.">
     <meta name="twitter:image" content="https://ironadamant.com/images/social-card.png">
 
     <script type="speculationrules">
@@ -139,9 +139,10 @@
             <p class="section-label">Portfolio</p>
             <h1>Work</h1>
             <p style="max-width: 40rem; margin-bottom: 1.5rem;">
-                Tools and products I've built and shipped. This page is proof I can build.
-                Two of them are testing tools: <a href="#auspex">Auspex</a> and <a href="#chisel">Chisel</a>.
-                The testing service is new. Filter by category. Detail lives in each repository or product site.
+                Open-source tools for AI coding agents, and other things I've shipped.
+                Mem-Harness, Libellus, Relatum, CoordinationHub and Sigillum are for long sessions.
+                <a href="#auspex">Auspex</a> and <a href="#chisel">Chisel</a> are testing tools, for the web app testing I still do.
+                Filter by category. Detail lives in each repository or product site.
             </p>
             <div class="work-case-note">
                 <p><a href="case-study.html">Case study: DOER</a></p>
@@ -164,6 +165,77 @@
 
             <div class="work-list" id="work-list" role="region" aria-label="Work items">
                 <!-- INJECT_WORK_LIST -->
+<article class="work-item" data-category="ai" id="mem-harness">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Mem-Harness</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Mem-Harness sits in front of the suite. Rules, claims, notes and the task board come back as one brief after compaction, and a sub-agent gets that brief when it starts. Before a compaction it asks for anything not saved yet, then saves those lines as notes. A project's own config can't run commands or hide tools. Rust, standard library only, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">AI agents</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Mem-Harness" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/mem-harness" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Mem-Harness/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="libellus">
+  <div class="work-card-image">
+    <img src="https://raw.githubusercontent.com/IronAdamant/Libellus/main/docs/images/board-dark.png" alt="Libellus board page for a demo project. Progress bars and a kanban of tasks shared by a main agent and two sub-agents." loading="lazy" decoding="async" width="640" height="400">
+  </div>
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Libellus</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Each agent keeps its own short notes and a ledger of the tokens and cost it reports. A main agent and its sub-agents share one task board, which people read as a page. After compaction, one command gives back a short brief to paste into the session. No model calls, no account, plain files on disk. Rust, standard library only, CLI and MCP server, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Libellus" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/libellus" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Libellus/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="relatum">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Relatum</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Relatum stores shared notes as files. A parent writes a fact once and names the note id. A child reads that note, instead of having the whole fact pasted into its prompt. Rust, standard library only, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Relatum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/relatum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="coordinationhub">
+  <div class="work-card-image">
+    <img src="https://raw.githubusercontent.com/IronAdamant/coordinationhub/main/screenshots/dashboard.png" alt="CoordinationHub dashboard with agents, tasks, and file locks" loading="lazy" decoding="async" width="640" height="400">
+  </div>
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>CoordinationHub</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>CoordinationHub records who is working, who holds which file, and which tasks are open, claimed or handed off. Agents reach it through MCP or the command line. A small page on the same machine shows the board live. Rust, standard library only, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Multi-agent</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/coordinationhub" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/coordinationhub" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="sigillum">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Sigillum</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Sigillum settles line endings, trailing spaces and the final newline, then hashes the content. A later check says whether the file still matches that stamp. The stamp does not say who made it. Rust, standard library only, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Sigillum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/sigillum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a></div>
+  </div>
+</article>
 <article class="work-item" data-category="testing" id="auspex">
   <div class="work-card-image">
     <img src="https://ironadamant.com/auspex/demo/consistencyhub.png" alt="Blurred screenshot of a logged-in wiki page from an Auspex check." loading="lazy" decoding="async" width="640" height="400">
@@ -254,21 +326,6 @@
 <a href="https://pypi.org/project/wikifier/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
   </div>
 </article>
-<article class="work-item" data-category="ai" id="coordinationhub">
-  <div class="work-card-image">
-    <img src="https://raw.githubusercontent.com/IronAdamant/coordinationhub/main/screenshots/dashboard.png" alt="CoordinationHub dashboard with agents, tasks, and file locks" loading="lazy" decoding="async" width="640" height="400">
-  </div>
-  <div class="work-item-body">
-    <div class="work-card-header">
-      <h2>CoordinationHub</h2>
-      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
-    </div>
-    <p>CoordinationHub tracks which agents are active, who holds which files, and which tasks are blocked. TTL locks, scope boundaries, messaging, and an SVG dashboard over SSE. Built for multi-agent local workflows with MCP and Claude Code hooks. Pure Python stdlib.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">SQLite</span><span class="tag">Multi-agent</span></div>
-    <div class="work-links"><a href="https://github.com/IronAdamant/coordinationhub" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://pypi.org/project/coordinationhub/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
-  </div>
-</article>
 <article class="work-item" data-category="ai" id="agentcreationkit">
   <div class="work-card-image">
     <img src="images/agentcreationkit-ck.jpg" alt="The Creation Kit showing Sandbox Room’s new Perks &amp; Stats terminals, built by an AI agent through AgentCreationKit" loading="lazy" decoding="async" width="640" height="400">
@@ -316,37 +373,9 @@
 <a href="https://pypi.org/project/trammel/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
   </div>
 </article>
-<article class="work-item" data-category="ai" id="mem-harness">
-  
-  <div class="work-item-body">
-    <div class="work-card-header">
-      <h2>Mem-Harness</h2>
-      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
-    </div>
-    <p>Mem-Harness puts Probatio, CoordinationHub, Wikifier, stele-context, Adsertio, Libellus, Chisel, Trammel and Relatum behind one server. Each shared feature has one owner, so the agent never sees two tools doing the same job. Before a compaction it asks the summary to list anything not yet saved, then saves those lines as notes. A project's own config can't run commands or hide tools. Rust, standard library only, MIT. Builds for Linux, macOS and Windows.</p>
-    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">AI agents</span></div>
-    <div class="work-links"><a href="https://github.com/IronAdamant/Mem-Harness" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://github.com/IronAdamant/Mem-Harness/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
-  </div>
-</article>
-<article class="work-item" data-category="ai" id="libellus">
-  <div class="work-card-image">
-    <img src="https://raw.githubusercontent.com/IronAdamant/Libellus/main/docs/images/board-dark.png" alt="Libellus board page for a demo project. Progress bars and a kanban of tasks shared by a main agent and two sub-agents." loading="lazy" decoding="async" width="640" height="400">
-  </div>
-  <div class="work-item-body">
-    <div class="work-card-header">
-      <h2>Libellus</h2>
-      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
-    </div>
-    <p>Each agent keeps its own short notes and a ledger of the tokens and cost it reports. A main agent and its sub-agents share one task board, which people read as a page. After compaction, one command gives back a short brief to paste into the session. No model calls, no account, plain files on disk. Rust, standard library only, CLI and MCP server, MIT.</p>
-    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
-    <div class="work-links"><a href="https://github.com/IronAdamant/Libellus" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://github.com/IronAdamant/Libellus/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
-  </div>
-</article>
 <article class="work-item" data-category="testing" id="adsertio">
   <div class="work-card-image">
-    <img src="https://raw.githubusercontent.com/IronAdamant/Adsertio/main/docs/images/claims.png" alt="Adsertio in a terminal. A malformed pointer refused with a suggested fix, then six claims judged verified, refuted or unverified." loading="lazy" decoding="async" width="640" height="400">
+    <img src="https://raw.githubusercontent.com/IronAdamant/Adsertio/main/docs/images/claims.png" alt="Adsertio in a terminal. A malformed pointer refused with a suggested fix, then claims judged verified, refuted or unverified." loading="lazy" decoding="async" width="640" height="400">
   </div>
   <div class="work-item-body">
     <div class="work-card-header">
