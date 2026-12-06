@@ -133,30 +133,9 @@
         <div class="container legal">
             <p class="section-label">Checklist</p>
             <h1>Common holes in AI-built apps</h1>
-            <p>A short list for founders. These are holes I keep seeing in websites and apps built with AI tools. Each line is something you can check yourself. This is not a full test.</p>
-            <p>Security checks are now open for booking. Only check systems you own.</p>
+            <p>A short list you can run yourself on a website or app. Each line is one thing to try. This is not a full test. Only look at a site or app you own.</p>
 
             <div class="check-list">
-                <article>
-                    <h2>Exposed API keys in front-end code</h2>
-                    <p>How to check: search the front-end source, and the built files the browser downloads, for keys, tokens, and other secret-looking strings.</p>
-                </article>
-                <article>
-                    <h2>Missing auth checks on API routes</h2>
-                    <p>How to check: open an account or data route in a private window, while signed out, and again as a second user. You should not see someone else's data.</p>
-                </article>
-                <article>
-                    <h2>Database rules left open</h2>
-                    <p>How to check: open the database settings and confirm row rules are on (Supabase RLS off means they are open), then try to read a table with the public key while signed out.</p>
-                </article>
-                <article>
-                    <h2>No rate limiting on login or sign-up</h2>
-                    <p>How to check: submit the same login, and the same sign-up, many times in a row. The app should slow or stop you, instead of accepting every try.</p>
-                </article>
-                <article>
-                    <h2>Password reset flaws</h2>
-                    <p>How to check: request a reset, open the link, and see whether it expires, whether it still works after you use it once, and whether you can finish it on your phone.</p>
-                </article>
                 <article>
                     <h2>Broken mobile sign-up</h2>
                     <p>How to check: create an account on a phone-width screen, including when the keyboard covers the button, and complete any email confirmation step.</p>
@@ -173,17 +152,13 @@
                     <h2>Payment and billing edge cases</h2>
                     <p>How to check: start checkout, go back, refresh, and use a declined test card if your provider gives you one. The plan on screen should match the plan you picked.</p>
                 </article>
-                <article>
-                    <h2>Sensitive data in URLs and logs</h2>
-                    <p>How to check: after sign-up and after a password reset, look at the address bar and the browser network log for emails, tokens, or reset codes.</p>
-                </article>
             </div>
 
             <div class="cta-band">
-                <p>Want these checked on your app? Ask for a free first look. I walk one customer journey and send the top 5 fixes.</p>
+                <p>Want these checked on your app? Ask for a free first look. I walk one customer journey and send what to fix first.</p>
                 <a class="btn btn-primary" href="contact.html#free-first-look">Ask for a free first look</a>
             </div>
-            <p>Want this as a PDF? Ask and I'll send it. Use the <a href="contact.html">contact page</a> or email <a href="mailto:info@ironadamant.com">info@ironadamant.com</a>.</p>
+            <p>Want this as a PDF? Ask and I'll send it. Use the <a href="contact.html">contact page</a> or email <a href="mailto:aron.amos@ironadamant.com">aron.amos@ironadamant.com</a>.</p>
         </div>
     </main>
 

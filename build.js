@@ -354,7 +354,7 @@ if (!cssOnly) {
   manifest.name = 'Iron Adamant';
   manifest.short_name = 'Iron Adamant';
   manifest.description =
-    'QA for websites and apps built with AI tools. Free first look: one customer journey and your top 5 fixes. Western Sydney, NSW.';
+    'Open-source tools for AI coding agents: memory that survives compaction, a shared board, and stamps on their work. Also web app testing and WCAG 2.2 AA checks. Western Sydney, NSW.';
   manifest.theme_color = '#3d9a7a';
   manifest.background_color = '#0c0e12';
   manifest.orientation = 'any';
