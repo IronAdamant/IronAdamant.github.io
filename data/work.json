@@ -16,12 +16,11 @@
       "title": "Mem-Harness",
       "type": "oss",
       "category": "ai",
-      "summary": "One MCP server and a set of Claude Code hooks in front of the suite, so the brief comes back after compaction.",
-      "description": "Mem-Harness sits in front of the suite. Rules, claims, notes and the task board come back as one brief after compaction, and a sub-agent gets that brief when it starts. Before a compaction it asks for anything not saved yet, then saves those lines as notes. A project's own config can't run commands or hide tools. Rust, standard library only, MIT.",
+      "summary": "One MCP server and native lifecycle hooks in front of the suite, so the brief comes back after compaction.",
+      "description": "Mem-Harness puts the suite behind one MCP server and native lifecycle hooks for Antigravity (AGY). Rules, claims, notes and the task board come back as one brief after compaction, each job has one owner, and protected files are blocked on both editor and shell calls. Rust, standard library only, MIT.",
       "techTags": [
         "Rust",
         "MCP",
-        "Claude Code",
         "AI agents"
       ],
       "links": [
@@ -182,14 +181,14 @@
       "title": "Chisel",
       "type": "oss",
       "category": "testing",
-      "summary": "Test impact analysis for LLM agents. Maps tests to code, scores risk, and suggests what to run after a change.",
-      "description": "Chisel maps the blast radius of code changes across many languages and test frameworks. Agents get targeted test suggestions, risk scores, and ownership signals instead of guessing. CLI, HTTP, and MCP. Pure Python with SQLite.",
+      "summary": "Finds which tests to run after a code change and highlights the riskiest files, so AI coding tools don't guess or run everything.",
+      "description": "Chisel maps how tests connect to source files across many languages. After an edit, it names the exact tests to run, scores risk from file history, tracks failing tests, and flags newly added check bypasses. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
       "imageSrc": "images/chisel-demo.png",
       "imageAlt": "Chisel risk map and test impact analysis UI",
       "techTags": [
-        "Python",
+        "Rust",
         "MCP",
-        "Test intelligence"
+        "Test selection"
       ],
       "links": [
         {
@@ -198,9 +197,181 @@
           "url": "https://github.com/IronAdamant/Chisel"
         },
         {
-          "text": "PyPI",
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Chisel/releases"
+        }
+      ]
+    },
+    {
+      "id": "probatio",
+      "title": "Probatio",
+      "type": "oss",
+      "category": "testing",
+      "summary": "Tests whether your existing tests actually catch bugs by making tiny, deliberate mistakes in a safe copy of your code.",
+      "description": "A passing test suite doesn't always check that code works. Probatio introduces small faults in an isolated copy of your project, runs your tests, and points to the exact lines where a bug slipped past unnoticed. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
+      "techTags": [
+        "Rust",
+        "MCP",
+        "Mutation testing"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Probatio"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Probatio/releases"
+        }
+      ]
+    },
+    {
+      "id": "vigil",
+      "title": "Vigil",
+      "type": "oss",
+      "category": "ai",
+      "summary": "Watches background builds, tests and servers for AI assistants and flags jobs that hang, loop or get left behind.",
+      "description": "When an AI assistant runs a background test or local server, it can get stuck waiting on a frozen process. Vigil checks real CPU, disk, output and network activity, alerts the assistant with plain evidence, and spots leftover servers after work moves on. Standalone Rust tool, CLI and MCP, MIT.",
+      "imageSrc": "https://raw.githubusercontent.com/IronAdamant/Vigil/main/docs/vigil.gif",
+      "imageAlt": "Vigil spotting a stuck test run, showing process evidence, and letting the assistant decide what to do.",
+      "techTags": [
+        "Rust",
+        "MCP",
+        "Process monitor"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Vigil"
+        },
+        {
+          "text": "npm",
           "icon": "box",
-          "url": "https://pypi.org/project/chisel-test-impact/"
+          "url": "https://www.npmjs.com/package/@iron_adamant/vigil"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Vigil/releases"
+        }
+      ]
+    },
+    {
+      "id": "mnema",
+      "title": "Mnema",
+      "type": "oss",
+      "category": "ai",
+      "summary": "A local long-term memory notebook for AI assistants that remembers decisions across all your projects without rewriting them.",
+      "description": "Mnema stores exact notes, documents and lessons in one local folder, remembers when a fact was true over time, and blocks retired mistakes from creeping back in. Includes keyword and fuzzy recall plus an optional local browser viewer. Standalone Rust tool, CLI and MCP, MIT.",
+      "techTags": [
+        "Rust",
+        "MCP",
+        "Memory"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Mnema"
+        },
+        {
+          "text": "npm",
+          "icon": "box",
+          "url": "https://www.npmjs.com/package/@iron_adamant/mnema"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Mnema/releases"
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "title": "Atlas",
+      "type": "oss",
+      "category": "ai",
+      "summary": "Maps how code, databases, infrastructure and docs connect across a whole project, showing what a change affects before you merge.",
+      "description": "Atlas builds one offline knowledge graph across 12+ languages plus SQL, Terraform, COBOL and Markdown. It groups subsystems, highlights central load-bearing files, traces cross-layer impact, and exports an interactive offline HTML map. Standalone Rust tool, CLI and MCP, MIT.",
+      "techTags": [
+        "Rust",
+        "MCP",
+        "Architecture"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Atlas"
+        },
+        {
+          "text": "npm",
+          "icon": "box",
+          "url": "https://www.npmjs.com/package/@iron_adamant/atlas"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Atlas/releases"
+        }
+      ]
+    },
+    {
+      "id": "praxis",
+      "title": "Praxis",
+      "type": "oss",
+      "category": "ai",
+      "summary": "Turns past coding runs into proven lessons and required test checks, without letting instruction files grow out of control.",
+      "description": "Praxis tracks what worked and what broke across sessions, only activates lessons backed by real checks, and tells assistants when a change needs targeted tests. Rules stay tamper-evident and local. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
+      "techTags": [
+        "Rust",
+        "MCP",
+        "AI agents"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Praxis"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Praxis/releases"
+        }
+      ]
+    },
+    {
+      "id": "velum",
+      "title": "Velum",
+      "type": "oss",
+      "category": "ai",
+      "summary": "The shared safety and file-checking core built into Mem-Harness and its companion tools.",
+      "description": "Velum provides one shared Rust core for content fingerprints, secret scrubbing, wrapping stored text cleanly for AI readers, checking URLs and reading office files or PDFs safely. Embedded directly into each tool with zero outside crates. Rust, standard library only, MIT.",
+      "techTags": [
+        "Rust",
+        "Core library",
+        "AI agents"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/IronAdamant/Velum"
+        },
+        {
+          "text": "npm",
+          "icon": "box",
+          "url": "https://www.npmjs.com/package/@iron_adamant/velum"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Velum/releases"
         }
       ]
     },
@@ -294,14 +465,14 @@
       "title": "Wikifier",
       "type": "oss",
       "category": "ai",
-      "summary": "A token-efficient codebase map for AI agents. Health matrix, dependency graphs, and per-file summaries so agents look things up instead of re-reading source.",
-      "description": "Wikifier gives coding agents a living map of any codebase: documentation health, dependency analysis (Python and JS/TS), circular dependency detection, and MCP tools so agents query a short summary instead of ingesting whole files. Pure Python stdlib, zero runtime dependencies.",
+      "summary": "A living map and change log of a codebase, so AI tools see which files depend on which and why code changed.",
+      "description": "Wikifier tracks how files link together, flags circular imports, and keeps a short log of why each file was changed. Maps refresh on their own when files move or change, and an optional local dashboard lets people browse the same tree. Standalone Rust tool, CLI and MCP, MIT.",
       "imageSrc": "https://raw.githubusercontent.com/IronAdamant/wikifier/main/screenshot/front_page_review.png",
       "imageAlt": "Wikifier dashboard showing health matrix and dependency graph",
       "techTags": [
-        "Python",
+        "Rust",
         "MCP",
-        "AI tooling"
+        "AI agents"
       ],
       "links": [
         {
@@ -310,9 +481,14 @@
           "url": "https://github.com/IronAdamant/wikifier"
         },
         {
-          "text": "PyPI",
+          "text": "npm",
           "icon": "box",
-          "url": "https://pypi.org/project/wikifier/"
+          "url": "https://www.npmjs.com/package/@iron_adamant/wikifier"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/wikifier/releases"
         }
       ]
     },
@@ -322,7 +498,7 @@
       "type": "oss",
       "category": "ai",
       "summary": "Lets AI coding agents build Fallout 4 mods hands-free: unattended FO4Edit runs, Creation Kit automation, Papyrus compiling, archive packing, and Mod Organizer 2 support.",
-      "description": "Claude Code used it to ship Sandbox Room 1.1 hands-free. It built the new room in FO4Edit, compiled the scripts, generated the navmesh in the Creation Kit, and checked every save, all before the in-game test. Built to avoid losing your work: Creation Kit sessions always end closed without saving, xEdit runs are read-only unless asked, unknown dialogs are screenshotted and never clicked, and every save is checked for added masters, navmesh index gaps and out-of-range ESL form IDs. The agent sets it up itself (AGENTS.md, ack doctor). Also used on Custom Legendary Modifications. Pure Python stdlib, Windows, MIT.",
+      "description": "An AI coding agent used it to ship Sandbox Room 1.1 hands-free. It built the new room in FO4Edit, compiled the scripts, generated the navmesh in the Creation Kit, and checked every save, all before the in-game test. Built to avoid losing your work: Creation Kit sessions always end closed without saving, xEdit runs are read-only unless asked, unknown dialogs are screenshotted and never clicked, and every save is checked for added masters, navmesh index gaps and out-of-range ESL form IDs. The agent sets it up itself (AGENTS.md, ack doctor). Also used on Custom Legendary Modifications. Pure Python stdlib, Windows, MIT.",
       "imageSrc": "images/agentcreationkit-ck.jpg",
       "imageAlt": "The Creation Kit showing Sandbox Room\u2019s new Perks & Stats terminals, built by an AI agent through AgentCreationKit",
       "techTags": [
@@ -359,14 +535,14 @@
       "title": "stele-context",
       "type": "oss",
       "category": "ai",
-      "summary": "Local context cache for LLM agents with hybrid search, multi-agent safety, and MCP tools. Runs fully offline.",
-      "description": "stele-context caches chunked project context so agents avoid re-reading unchanged files. Hybrid vector + keyword search, symbol graph, and locking for multi-agent use. Pure Python, optional tree-sitter, 100% offline capable.",
+      "summary": "Fast offline code search for AI coding assistants, so they look up symbols and references instead of re-reading whole files.",
+      "description": "stele-context builds a local index of functions, definitions, and references across a project and its worktrees. Assistants find what calls what in milliseconds, and stale indexes refresh automatically on read. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
       "imageSrc": "images/stele-context-search-demo.png",
       "imageAlt": "stele-context semantic search results",
       "techTags": [
-        "Python",
+        "Rust",
         "MCP",
-        "Vector search"
+        "Code search"
       ],
       "links": [
         {
@@ -375,9 +551,9 @@
           "url": "https://github.com/IronAdamant/stele-context"
         },
         {
-          "text": "PyPI",
-          "icon": "box",
-          "url": "https://pypi.org/project/stele-context/"
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/stele-context/releases"
         }
       ]
     },
@@ -386,12 +562,12 @@
       "title": "Trammel",
       "type": "oss",
       "category": "ai",
-      "summary": "Planning and execution harness for LLM-assisted coding. Dependency-aware strategies, beam search, and learned constraints.",
-      "description": "Trammel decomposes multi-file goals into step sequences, explores strategy variants, verifies incrementally, and caches successful recipes. Designed for agents that need structure, not just chat.",
+      "summary": "Plans multi-file changes in the right order and checks tests in a clean copy of the project before anything is merged.",
+      "description": "Trammel breaks bigger edits into ordered steps, runs tests in an isolated temporary copy so stray files can't hide a bug, and records clear pass receipts or clean rollbacks when an attempt fails. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
       "imageSrc": "images/trammel-demo.png",
       "imageAlt": "Trammel planning harness overview",
       "techTags": [
-        "Python",
+        "Rust",
         "MCP",
         "Planning"
       ],
@@ -402,9 +578,14 @@
           "url": "https://github.com/IronAdamant/Trammel"
         },
         {
-          "text": "PyPI",
+          "text": "npm",
           "icon": "box",
-          "url": "https://pypi.org/project/trammel/"
+          "url": "https://www.npmjs.com/package/@iron_adamant/trammel"
+        },
+        {
+          "text": "Releases",
+          "icon": "download",
+          "url": "https://github.com/IronAdamant/Trammel/releases"
         }
       ]
     },
@@ -413,8 +594,8 @@
       "title": "Adsertio",
       "type": "oss",
       "category": "testing",
-      "summary": "Checks an AI agent's claims against proof already on disk. Each claim is verified, refuted or unverified, worked out fresh every time.",
-      "description": "An agent says \"the retry change passes\". Adsertio ties that claim to pointers into what Trammel, Chisel, Probatio and Relatum already wrote, and reads them again on every view. The verdict is never stored, and a file it doesn't understand never counts as proof. No model calls, and it never writes into other tools' folders. Rust, standard library only, CLI and MCP server, MIT.",
+      "summary": "Checks an AI assistant's claims against real proof already on disk. Every claim is graded verified, refuted or unverified fresh each time.",
+      "description": "Instead of taking an assistant's word that tests passed, Adsertio links each claim to real receipts from Trammel, Chisel, Probatio, Relatum, Sigillum and structured check outputs, then re-checks them on disk every time you look. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.",
       "imageSrc": "https://raw.githubusercontent.com/IronAdamant/Adsertio/main/docs/images/claims.png",
       "imageAlt": "Adsertio in a terminal. A malformed pointer refused with a suggested fix, then claims judged verified, refuted or unverified.",
       "techTags": [

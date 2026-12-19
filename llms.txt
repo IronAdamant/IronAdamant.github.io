@@ -7,7 +7,7 @@ Aron Amos runs Iron Adamant as a sole trader from Western Sydney, NSW, Australia
 ## Tools
 
 - [Work](https://ironadamant.com/work.html): The tools, including the long-session ones and the testing tools.
-- [Mem-Harness](https://github.com/IronAdamant/Mem-Harness): One MCP server and Claude Code hooks in front of the suite, so the brief comes back after compaction.
+- [Mem-Harness](https://github.com/IronAdamant/Mem-Harness): One MCP server and native lifecycle hooks in front of the suite, so the brief comes back after compaction.
 - [Libellus](https://github.com/IronAdamant/Libellus): A private notepad, cost ledger and shared task board, so the work survives compaction.
 - [Relatum](https://github.com/IronAdamant/Relatum): Pass-by-reference notes. A parent writes a fact once, and children read it by id.
 - [CoordinationHub](https://github.com/IronAdamant/coordinationhub): A shared board for who is working, who holds which file, and which tasks are open.

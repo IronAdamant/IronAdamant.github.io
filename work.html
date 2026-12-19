@@ -172,8 +172,8 @@
       <h2>Mem-Harness</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>Mem-Harness sits in front of the suite. Rules, claims, notes and the task board come back as one brief after compaction, and a sub-agent gets that brief when it starts. Before a compaction it asks for anything not saved yet, then saves those lines as notes. A project's own config can't run commands or hide tools. Rust, standard library only, MIT.</p>
-    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">AI agents</span></div>
+    <p>Mem-Harness puts the suite behind one MCP server and native lifecycle hooks for Antigravity (AGY). Rules, claims, notes and the task board come back as one brief after compaction, each job has one owner, and protected files are blocked on both editor and shell calls. Rust, standard library only, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/Mem-Harness" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
 <a href="https://www.npmjs.com/package/@iron_adamant/mem-harness" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
 <a href="https://github.com/IronAdamant/Mem-Harness/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
@@ -260,10 +260,94 @@
       <h2>Chisel</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>Chisel maps the blast radius of code changes across many languages and test frameworks. Agents get targeted test suggestions, risk scores, and ownership signals instead of guessing. CLI, HTTP, and MCP. Pure Python with SQLite.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Test intelligence</span></div>
+    <p>Chisel maps how tests connect to source files across many languages. After an edit, it names the exact tests to run, scores risk from file history, tracks failing tests, and flags newly added check bypasses. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Test selection</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/Chisel" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://pypi.org/project/chisel-test-impact/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
+<a href="https://github.com/IronAdamant/Chisel/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="testing" id="probatio">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Probatio</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>A passing test suite doesn't always check that code works. Probatio introduces small faults in an isolated copy of your project, runs your tests, and points to the exact lines where a bug slipped past unnoticed. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Mutation testing</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Probatio" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://github.com/IronAdamant/Probatio/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="vigil">
+  <div class="work-card-image">
+    <img src="https://raw.githubusercontent.com/IronAdamant/Vigil/main/docs/vigil.gif" alt="Vigil spotting a stuck test run, showing process evidence, and letting the assistant decide what to do." loading="lazy" decoding="async" width="640" height="400">
+  </div>
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Vigil</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>When an AI assistant runs a background test or local server, it can get stuck waiting on a frozen process. Vigil checks real CPU, disk, output and network activity, alerts the assistant with plain evidence, and spots leftover servers after work moves on. Standalone Rust tool, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Process monitor</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Vigil" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/vigil" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Vigil/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="mnema">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Mnema</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Mnema stores exact notes, documents and lessons in one local folder, remembers when a fact was true over time, and blocks retired mistakes from creeping back in. Includes keyword and fuzzy recall plus an optional local browser viewer. Standalone Rust tool, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Memory</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Mnema" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/mnema" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Mnema/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="atlas">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Atlas</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Atlas builds one offline knowledge graph across 12+ languages plus SQL, Terraform, COBOL and Markdown. It groups subsystems, highlights central load-bearing files, traces cross-layer impact, and exports an interactive offline HTML map. Standalone Rust tool, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Architecture</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Atlas" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/atlas" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Atlas/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="praxis">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Praxis</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Praxis tracks what worked and what broke across sessions, only activates lessons backed by real checks, and tells assistants when a change needs targeted tests. Rules stay tamper-evident and local. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Praxis" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://github.com/IronAdamant/Praxis/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
+  </div>
+</article>
+<article class="work-item" data-category="ai" id="velum">
+  
+  <div class="work-item-body">
+    <div class="work-card-header">
+      <h2>Velum</h2>
+      <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
+    </div>
+    <p>Velum provides one shared Rust core for content fingerprints, secret scrubbing, wrapping stored text cleanly for AI readers, checking URLs and reading office files or PDFs safely. Embedded directly into each tool with zero outside crates. Rust, standard library only, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">Core library</span><span class="tag">AI agents</span></div>
+    <div class="work-links"><a href="https://github.com/IronAdamant/Velum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
+<a href="https://www.npmjs.com/package/@iron_adamant/velum" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Velum/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
   </div>
 </article>
 <article class="work-item" data-category="application" id="interpres">
@@ -320,10 +404,11 @@
       <h2>Wikifier</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>Wikifier gives coding agents a living map of any codebase: documentation health, dependency analysis (Python and JS/TS), circular dependency detection, and MCP tools so agents query a short summary instead of ingesting whole files. Pure Python stdlib, zero runtime dependencies.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">AI tooling</span></div>
+    <p>Wikifier tracks how files link together, flags circular imports, and keeps a short log of why each file was changed. Maps refresh on their own when files move or change, and an optional local dashboard lets people browse the same tree. Standalone Rust tool, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">AI agents</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/wikifier" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://pypi.org/project/wikifier/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
+<a href="https://www.npmjs.com/package/@iron_adamant/wikifier" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/wikifier/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
   </div>
 </article>
 <article class="work-item" data-category="ai" id="agentcreationkit">
@@ -335,7 +420,7 @@
       <h2>AgentCreationKit</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>Claude Code used it to ship Sandbox Room 1.1 hands-free. It built the new room in FO4Edit, compiled the scripts, generated the navmesh in the Creation Kit, and checked every save, all before the in-game test. Built to avoid losing your work: Creation Kit sessions always end closed without saving, xEdit runs are read-only unless asked, unknown dialogs are screenshotted and never clicked, and every save is checked for added masters, navmesh index gaps and out-of-range ESL form IDs. The agent sets it up itself (AGENTS.md, ack doctor). Also used on Custom Legendary Modifications. Pure Python stdlib, Windows, MIT.</p>
+    <p>An AI coding agent used it to ship Sandbox Room 1.1 hands-free. It built the new room in FO4Edit, compiled the scripts, generated the navmesh in the Creation Kit, and checked every save, all before the in-game test. Built to avoid losing your work: Creation Kit sessions always end closed without saving, xEdit runs are read-only unless asked, unknown dialogs are screenshotted and never clicked, and every save is checked for added masters, navmesh index gaps and out-of-range ESL form IDs. The agent sets it up itself (AGENTS.md, ack doctor). Also used on Custom Legendary Modifications. Pure Python stdlib, Windows, MIT.</p>
     <div class="tag-list"><span class="tag">Python</span><span class="tag">AI agents</span><span class="tag">Win32 automation</span><span class="tag">Game modding</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/AgentCreationKit" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
 <a href="https://x.com/Iron_Adamant/status/2110544522652549183" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#x-twitter"/></svg> Demo</a>
@@ -352,10 +437,10 @@
       <h2>stele-context</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>stele-context caches chunked project context so agents avoid re-reading unchanged files. Hybrid vector + keyword search, symbol graph, and locking for multi-agent use. Pure Python, optional tree-sitter, 100% offline capable.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Vector search</span></div>
+    <p>stele-context builds a local index of functions, definitions, and references across a project and its worktrees. Assistants find what calls what in milliseconds, and stale indexes refresh automatically on read. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Code search</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/stele-context" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://pypi.org/project/stele-context/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
+<a href="https://github.com/IronAdamant/stele-context/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
   </div>
 </article>
 <article class="work-item" data-category="ai" id="trammel">
@@ -367,10 +452,11 @@
       <h2>Trammel</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>Trammel decomposes multi-file goals into step sequences, explores strategy variants, verifies incrementally, and caches successful recipes. Designed for agents that need structure, not just chat.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Planning</span></div>
+    <p>Trammel breaks bigger edits into ordered steps, runs tests in an isolated temporary copy so stray files can't hide a bug, and records clear pass receipts or clean rollbacks when an attempt fails. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
+    <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Planning</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/Trammel" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
-<a href="https://pypi.org/project/trammel/" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> PyPI</a></div>
+<a href="https://www.npmjs.com/package/@iron_adamant/trammel" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#box"/></svg> npm</a>
+<a href="https://github.com/IronAdamant/Trammel/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
   </div>
 </article>
 <article class="work-item" data-category="testing" id="adsertio">
@@ -382,7 +468,7 @@
       <h2>Adsertio</h2>
       <span class="badge badge-oss"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> Open source</span>
     </div>
-    <p>An agent says &quot;the retry change passes&quot;. Adsertio ties that claim to pointers into what Trammel, Chisel, Probatio and Relatum already wrote, and reads them again on every view. The verdict is never stored, and a file it doesn't understand never counts as proof. No model calls, and it never writes into other tools' folders. Rust, standard library only, CLI and MCP server, MIT.</p>
+    <p>Instead of taking an assistant's word that tests passed, Adsertio links each claim to real receipts from Trammel, Chisel, Probatio, Relatum, Sigillum and structured check outputs, then re-checks them on disk every time you look. Standalone Rust tool with no outside dependencies, CLI and MCP, MIT.</p>
     <div class="tag-list"><span class="tag">Rust</span><span class="tag">MCP</span><span class="tag">Test evidence</span></div>
     <div class="work-links"><a href="https://github.com/IronAdamant/Adsertio" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg> GitHub</a>
 <a href="https://github.com/IronAdamant/Adsertio/releases" class="btn btn-link" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#download"/></svg> Releases</a></div>
